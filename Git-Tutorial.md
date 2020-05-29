@@ -1,3 +1,5 @@
+https://education.github.com/git-cheat-sheet-education.pdf
+
 ## Cloning or Downloading
 
 ```bash
@@ -39,4 +41,9 @@ if orgin is undefined, set it with this command, then push
 
 ```bash
 git remote add orgin <url>
+```
+
+# Pulling down changes
+```bash
+git pull
 ```
